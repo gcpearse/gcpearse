@@ -1,6 +1,6 @@
 # Hi, I'm Glen 👋🏼
 
-I'm a software engineer at **StuRents** where I mainly work with PHP, React (TypeScript), and MySQL, while also dabbling in Go, Python, and Rust 🦀
+I'm currently a software engineer mainly working with PHP, React (TypeScript), and MySQL, while also dabbling in Go, Python, and Rust 🦀
 
 ---
 
