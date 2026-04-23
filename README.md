@@ -1,7 +1,5 @@
 # Hi, I'm Glen 👋🏼
 
-I'm currently a software engineer at **StuRents** where I mainly work with PHP and TypeScript, while also dabbling in Go, Python, and Rust 🦀
-
 ---
 
 <!---
