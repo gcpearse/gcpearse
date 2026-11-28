@@ -1,4 +1,4 @@
-# Hi, I'm Glen 👋🏼
+# Hi, I'm Glen. Co-founder and CTO of NovaWill 📜
 
 ---
 
